@@ -1,0 +1,15 @@
+[submodule "video-skills/hyperframes"]
+	path = video-skills/hyperframes
+	url = https://github.com/heygen-com/hyperframes.git
+[submodule "video-skills/OpenMontage"]
+	path = video-skills/OpenMontage
+	url = https://github.com/OpenMontageInc/OpenMontage.git
+[submodule "video-skills/hypit"]
+	path = video-skills/hypit
+	url = https://github.com/hypit-ai/hypit.git
+[submodule "video-skills/video-shotcraft"]
+	path = video-skills/video-shotcraft
+	url = https://github.com/Vincentwei1021/video-shotcraft.git
+[submodule "video-skills/lemo-opuscar"]
+	path = video-skills/lemo-opuscar
+	url = https://github.com/lemomo-ai/lemo-opuscar.git
